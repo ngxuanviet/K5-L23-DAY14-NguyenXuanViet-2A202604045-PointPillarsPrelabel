@@ -7,8 +7,7 @@
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: ...
-- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): ...
+- Tham số tôi nghĩ giảm công sửa nhiều nhất là score_thr, vì hiện tại prelabel đang tạo ra nhiều box thừa ở phía xa, ví dụ cây dễ nhầm thành car
 
 ## 2. Tập A: sửa tay và tune
 
